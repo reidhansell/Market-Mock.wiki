@@ -15,12 +15,12 @@ Market Mock is a free, educational paper-trading platform designed by Reid Hanse
 Quests in Market Mock serve as a guide to the "game," helping users learn the ropes of investing. They start simple, such as "add a ticker to your watchlist," and progressively become more challenging, like "double your money."
 
 ### Leaderboards
-Leaderboards foster a sense of competition and achievement, making the learning process more engaging.
+Leaderboards (anonymous) foster a sense of competition and achievement, making the learning process more engaging.
 
 ## Technology Stack
 Market Mock is built using the following technologies:
-- Frontend: TypeScript, React
-- Backend: Node.js
+- Frontend: React.js (TSX)
+- Backend: Node.js (TS)
 - Database: Local MySQL
 - Hosting: [RackNerd](https://www.racknerd.com/)
 
@@ -32,22 +32,22 @@ The master diagram located in the top-level folder offers a comprehensive view o
 
 ## Contribution Process
 We welcome contributions! Here are the steps to contribute to Market Mock:
-1. **Create an Issue:** Every change begins with creating an issue.
+1. **Create an Issue using one of the provided templates:** Every change begins with creating an issue.
 2. **Kanban Columns:** Follow the project through the Kanban columns: Backlog, Sprint, In Progress, QA, DevOps, Done.
 3. **Pull Request:** Issues should have an associated pull request before closing.
 
-**Issue Labels:**
+**Issue Labels/Templates:**
 - Feature
 - Enhancement
 - Bug
-- Duplicate
+- Duplicate (no template)
 - Documentation
-
-**Feature Stories:** Features are written in story format.
 
 ## Contact
 If you have any questions, suggestions, or would like to contribute to Market Mock, please send an email to [reidhansell@gmail.com](mailto:reidhansell@gmail.com) with the subject "Market Mock."
 
 ## License
-The licensing for Market Mock is currently being determined. Stay tuned for updates!
 
+Market Mock is licensed under the MIT License. This means that you are free to use, modify, and distribute the software, as long as you include the original copyright and license notice in any copy of the software or any substantial portion of it. For more details, refer to the file in the repository.
+
+You can read the full text and the permissions, limitations, and conditions of the MIT License [here](https://opensource.org/licenses/MIT).
