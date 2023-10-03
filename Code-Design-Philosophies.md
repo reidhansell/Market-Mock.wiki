@@ -56,6 +56,7 @@ TBD
 
 ## 7. TypeScript
 ### Philosophy
-- TypeScript interfaces or types should be defined for all data structures.
-- API response interfaces should be built in request functions using the data structure models.
-- TypeScript interfaces for working with third-party libraries is acceptable.
+- TypeScript interfaces should be defined for all data structures.
+- API response interfaces should be built in request functions using the data structure interfaces.
+- Making TypeScript interfaces for working with third-party libraries is acceptable.
+- Extending the data structure interfaces for ease of use in guaranteed situations is acceptable.
