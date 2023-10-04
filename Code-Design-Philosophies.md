@@ -52,9 +52,9 @@ Displaying, validating, and light manipulation of data.
 
 ## 6. Tests
 ### Philosophy
-- The UI layer does not require unit testing.
-- Top-level files such as server.ts and index.tsx do not require unit testing.
-- Engineers should aim for 100% test coverage
+ - The UI layer does not require unit testing. This decision is based on the tediousness of UI test implementation and the readily apparent nature of most UI errors.
+ - Files like server.ts are exempt from unit testing. These files primarily make external module function calls and have minimal internal functionality.
+ - While aiming for 100% test coverage is encouraged, it's essential that tests are meaningful and genuinely contribute to the code's robustness.
 
 ## 7. TypeScript
 ### Philosophy
