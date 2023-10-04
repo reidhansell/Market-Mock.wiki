@@ -52,7 +52,9 @@ Displaying, validating, and light manipulation of data.
 
 ## 6. Tests
 ### Philosophy
-TBD
+- The UI layer does not require unit testing.
+- Top-level files such as server.ts and index.tsx do not require unit testing.
+- Engineers should aim for 100% test coverage
 
 ## 7. TypeScript
 ### Philosophy
