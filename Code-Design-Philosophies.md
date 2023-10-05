@@ -52,9 +52,10 @@ Displaying, validating, and light manipulation of data.
 
 ## 6. Tests
 ### Philosophy
- - The UI layer does not require unit testing. This decision is based on the tediousness of UI test implementation and the readily apparent nature of most UI errors.
- - Files like server.ts are exempt from unit testing. These files primarily make external module function calls and have minimal internal functionality.
- - While aiming for 100% test coverage is encouraged, it's essential that tests are meaningful and genuinely contribute to the code's robustness.
+- All exported functions must be tested.
+- Private functions need not be tested.
+- Test every file below the top-level files. The exported functions of top-level files will be used/tested by the user.
+- If functions are low-logic or high-library, write a bare-bones test case with a comment explaining your decision.
 
 ## 7. TypeScript
 ### Philosophy
