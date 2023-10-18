@@ -22,7 +22,7 @@ Market Mock is built using the following technologies:
 - Frontend: React.js (TSX)
 - Backend: Node.js (TS)
 - Database: Local MySQL
-- Hosting: [RackNerd](https://www.racknerd.com/)
+- Hosting: VPS by [RackNerd](https://www.racknerd.com/)
 - Containerization: Docker
 - Reverse Proxy / Load Balancing: nginx
 
