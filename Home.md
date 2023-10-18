@@ -46,7 +46,7 @@ We welcome contributions! Here are the steps to contribute to Market Mock:
 - Documentation
 
 ## Contact
-If you have any questions, suggestions, or would like to contribute to Market Mock, please send an email to [reidhansell@gmail.com](mailto:reidhansell@gmail.com) with the subject "Market Mock."
+If you have any questions, suggestions, or would like to contribute to Market Mock, please send an email to [marketmock@gmail.com](mailto:marketmock@gmail.com) with the subject "Market Mock."
 
 ## License
 
