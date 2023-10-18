@@ -23,6 +23,8 @@ Market Mock is built using the following technologies:
 - Backend: Node.js (TS)
 - Database: Local MySQL
 - Hosting: [RackNerd](https://www.racknerd.com/)
+- Containerization: Docker
+- Reverse Proxy / Load Balancing: nginx
 
 ## Data Caching and API
 Market Mock utilizes data caching to optimize third-party API requests. The system checks whether up-to-date information is stored; if not, it requests more data from [Market Stack](https://marketstack.com/documentation).
