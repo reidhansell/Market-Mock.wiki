@@ -61,5 +61,5 @@ Displaying, validating, and light manipulation of data.
 ### Philosophy
 - TypeScript interfaces should be defined for all data structures.
 - API response interfaces should be built in request functions using the data structure interfaces.
-- Making TypeScript interfaces for working with third-party libraries is acceptable.
+- Making TypeScript interfaces for working with third-party libraries or APIs is acceptable.
 - Extending the data structure interfaces for ease of use in guaranteed situations is acceptable.
