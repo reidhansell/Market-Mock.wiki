@@ -43,8 +43,9 @@ Our nginx setup handles:
 - **Frontend**: React's build process includes configurations. Hence, during frontend builds, developers should use production configurations.
 
 ## Deployment Steps
-
-1. Build both the frontend and backend Docker images.
-2. Transfer these images to the RackNerd VPS.
-3. On the VPS, initiate the deployment:
-   ```docker-compose up```
+1. Set the client config to production. Server URL: ```https://marketmock.app```.
+2. Build both the frontend and backend Docker images: ```docker-compose build```
+3. Save both the front and backend Docker images: ```docker save -o market-mock_backend.tar market-mock_backend:latest``` ```docker save -o market-mock_frontend.tar market-mock_frontend:latest```
+4. Transfer these images to the RackNerd VPS.
+5. Load the docker images onto the VPS: ```docker load -i ./market-mock_backend.tar``` ```docker load -i ./market-mock_frontend.tar```
+6. Initiate the deployment: ```docker-compose up```
