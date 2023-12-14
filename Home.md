@@ -14,9 +14,6 @@ Market Mock is a free, educational paper-trading platform designed with the aim 
 ### Quests
 Quests in Market Mock serve as a guide to the "game," helping users learn the ropes of investing. They start simple, such as "add a ticker to your watchlist," and progressively become more challenging, like "double your money."
 
-### Leaderboards
-Leaderboards (anonymous) foster a sense of competition and achievement, making the learning process more engaging.
-
 ## Technology Stack
 Market Mock is built using the following technologies:
 - Frontend: React.js (TSX)
