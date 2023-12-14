@@ -25,11 +25,8 @@ This approach ensures consistency and isolation of each application component.
 Our nginx setup handles:
 
 - **Reverse Proxy**: Routing traffic to the correct container.
-- **Load Balancing**: Efficiently distributing incoming traffic.
 - **SSL**: Managing SSL certificates and secure connections.
 - **HTTPS Redirecting**: Ensuring all connections use HTTPS.
-
-> Note: The specific nginx setup details are to be revisited.
 
 ## Hosting and Domain
 
