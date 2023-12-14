@@ -1,6 +1,6 @@
 # Welcome to the Market Mock Wiki!
 
-Market Mock is a free, educational paper-trading platform designed by Reid Hansell, a software developer with a degree in CS from Colorado State University. This platform aims to make learning about and practicing investing a fun and engaging experience through game-like elements such as quests and leaderboards.
+Market Mock is a free, educational paper-trading platform designed with the aim to make learning about and practicing investing a fun and engaging experience through game-like elements such as quests and leaderboards.
 
 ## Table of Contents
 - [Features](#features)
